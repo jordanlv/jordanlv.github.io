@@ -30,7 +30,7 @@ export const ui = {
     noResults: 'No publication matches these filters.',
     showMore: 'Show more publications',
     toggleTheme: 'Toggle dark mode',
-    types: { Preprint: 'Preprint', Conference: 'Conference', Workshop: 'Workshop', Paper: 'Paper' },
+    types: { Preprint: 'Preprint', Conference: 'Conference', Workshop: 'Workshop', Journal: 'Journal', Paper: 'Paper' },
     // Paper pages
     allPublications: 'All publications',
     readOn: 'Read on',
@@ -61,7 +61,7 @@ export const ui = {
     noResults: 'Aucune publication ne correspond à ces filtres.',
     showMore: 'Voir plus de publications',
     toggleTheme: 'Activer ou désactiver le mode sombre',
-    types: { Preprint: 'Prépublication', Conference: 'Conférence', Workshop: 'Atelier', Paper: 'Article' },
+    types: { Preprint: 'Prépublication', Conference: 'Conférence', Workshop: 'Atelier', Journal: 'Revue', Paper: 'Article' },
     // Paper pages
     allPublications: 'Toutes les publications',
     readOn: 'Lire sur',
