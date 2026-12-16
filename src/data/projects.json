@@ -10,5 +10,16 @@
     "tags": ["Rust", "Kubernetes", "Controller", "Cloud Native"],
     "github": "https://github.com/kubesleeper/kubesleeper",
     "website": "https://kubesleeper.com"
+  },
+  {
+    "id": "core-citation",
+    "title": "CORE·CITATION",
+    "badge": "JavaScript · Chrome Extension",
+    "description": {
+      "en": "A privacy-first Chrome extension that adds an interactive venue ranking bar to Google Scholar profiles, combining CORE conference rankings and SCImago SJR journal quartiles with live filtering, sorting, and CSV export — running 100% locally.",
+      "fr": "Une extension Chrome respectueuse de la vie privée qui ajoute une barre interactive de classements sur Google Scholar, combinant les rangs de conférences CORE et les quartiles de revues SCImago SJR avec filtrage en direct, tri et export CSV en 100 % local."
+    },
+    "tags": ["JavaScript", "Chrome Extension", "Google Scholar", "Bibliometrics"],
+    "github": "https://github.com/jordanlv/core-citation"
   }
 ]
