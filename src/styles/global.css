@@ -831,6 +831,7 @@ h1 {
 .prose a { color: var(--text); text-underline-offset: 3px; }
 .prose strong { color: var(--text); font-weight: 600; }
 .prose img { max-width: 100%; border-radius: 10px; border: 1px solid var(--border); }
+.prose video { display: block; width: 100%; border-radius: var(--radius); border: 1px solid var(--border); background: #000; }
 .prose blockquote { margin: 0 0 16px; padding-left: 16px; border-left: 2px solid var(--border); color: var(--muted); }
 .prose code { font-family: var(--mono); font-size: 0.9em; }
 .prose-empty { font-style: italic; color: var(--muted); }
